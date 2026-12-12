@@ -27,7 +27,7 @@ Independent AI tooling, ComfyUI workflow engineering, and local-first developer 
   - `ComfyUI-Doctor` 12G 排坑体验版 (`¥9.90`) & Windows 懒人拖拽修复包 (`¥29`)
   - `Agent Receipt` 防烧钱 Hook 体验版 (`¥9.90`) & 可视化看板部署包 (`¥29`)
   - `AI漫剧 + Wan 2.2` 12G 实测整合包 (`¥39`)
-- **Storefront**: [Sakura Dev Studio](http://sakura.dreamapi.club) · Contact: `gonewiththesakura@gmail.com`
+- **Storefront**: [Sakura Dev Studio (爱发电 ¥9.90+)](https://afdian.com/a/AIwenXZ) · [Agent Receipt](https://gonewiththesakura-creator.github.io/agent-receipt/) · Contact: `gonewiththesakura@gmail.com`
 - **Global Voluntary Support (USDC — No Paywall)**:
   - Solana USDC: `8kHDzF8LUbYqjZ77XvgQETxEnBaYuhb9WVGH48Gz7YKR`
   - Base / EVM USDC: `0xc2b4b01f0c91dec40e4fddab25c22ec482f24741`
